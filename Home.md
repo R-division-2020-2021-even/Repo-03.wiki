@@ -1,4 +1,4 @@
-# Welcome to the Repo-03 wiki!!
+# Welcome to the Repo-03 wiki!
 
 ![Welcome](https://github.com/R-division-2020-2021-even/Repo-03/blob/main/Screenshot%20(127).png?raw=true)
 
