@@ -13,5 +13,5 @@
 |  4   | Gagan G    |01FE20BEE079 | 1811    |
 |  5   | Pradeep M    |01FE16BEC125 | 1891  |
 ## Team guide :
-Prof. Nandish Humbi . 
+Prof. Nandish Humbi 
 
